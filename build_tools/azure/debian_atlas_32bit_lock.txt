@@ -12,7 +12,7 @@ cython==0.29.32
     # via -r build_tools/azure/debian_atlas_32bit_requirements.txt
 importlib-metadata==4.12.0
     # via pytest
-joblib==1.0.0
+joblib==1.2.0
     # via -r build_tools/azure/debian_atlas_32bit_requirements.txt
 more-itertools==8.14.0
     # via pytest
@@ -24,7 +24,7 @@ py==1.11.0
     # via pytest
 pyparsing==3.0.9
     # via packaging
-pytest==5.0.1
+pytest==9.0.3
     # via -r build_tools/azure/debian_atlas_32bit_requirements.txt
 threadpoolctl==2.2.0
     # via -r build_tools/azure/debian_atlas_32bit_requirements.txt
